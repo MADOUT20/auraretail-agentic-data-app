@@ -382,6 +382,24 @@ statement: |
     reason_code
   FROM public.trigger_vip_priority_reroute($1, $2);
 
+---
+kind: tool
+name: alloydb_get_regional_vip_exposure
+type: postgres-sql
+source: alloydb_pg18
+description: >
+  Returns region-by-region live VIP cart counts and exposed checkout revenue
+  from public.v_live_vip_checkout_guard for executive triage.
+statement: |
+  SELECT
+    region,
+    recommended_action,
+    COUNT(*) AS vip_carts_at_risk,
+    ROUND(SUM(cart_total_usd), 2) AS exposed_revenue_usd
+  FROM public.v_live_vip_checkout_guard
+  GROUP BY region, recommended_action
+  ORDER BY exposed_revenue_usd DESC;
+
 # -----------------------------------------------------------------------------
 # LEAST-PRIVILEGE TOOLSETS (MAPPED 1-TO-1 TO ADK SPECIALIST AGENTS)
 # -----------------------------------------------------------------------------
@@ -409,6 +427,7 @@ tools:
   - alloydb_list_at_risk_vip_carts
   - alloydb_get_cart_details
   - alloydb_get_intervention_ledger
+  - alloydb_get_regional_vip_exposure
 ---
 kind: toolset
 name: checkout_rescue_action_toolset
