@@ -1,3 +1,21 @@
+> **Live Deployment & Extension (Code Vipassana Season 17)**
+> - **GCP Project:** `code-vipassana-s17`
+> - **Live Cloud Run Command Center:** https://auraretail-command-center-h7fc4dohda-uc.a.run.app
+> - **Extension Notes:** [`docs/CUSTOM_EXTENSION_NOTES.md`](docs/CUSTOM_EXTENSION_NOTES.md)
+
+---
+> **Live Deployment & Extension (Code Vipassana Season 17)**
+> - **GCP Project:** `code-vipassana-s17`
+> - **Live Cloud Run Command Center:** https://auraretail-command-center-h7fc4dohda-uc.a.run.app
+> - **Extension Notes:** [`docs/CUSTOM_EXTENSION_NOTES.md`](docs/CUSTOM_EXTENSION_NOTES.md)
+
+---
+> **Live Deployment & Extension (Code Vipassana Season 17)**
+> - **GCP Project:** `code-vipassana-s17`
+> - **Live Cloud Run Command Center:** https://auraretail-command-center-h7fc4dohda-uc.a.run.app
+> - **Extension Notes:** [`docs/CUSTOM_EXTENSION_NOTES.md`](docs/CUSTOM_EXTENSION_NOTES.md)
+
+---
 # Project 5: Putting It All Together — Multi-Agent Data App with Google ADK & MCP Toolbox on Cloud Run
 
 > **Part 5 (Series Finale) of the 5-Part Enterprise Agentic Data Science Series on Google Cloud**
